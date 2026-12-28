@@ -1,4 +1,4 @@
-# AI ENGINEERING
+# AI Engineering
 
 A Python project focused on data cleaning and preprocessing using Pandas.
 
@@ -9,6 +9,7 @@ A Python project focused on data cleaning and preprocessing using Pandas.
 
 ## Project Structure
 
+```text
 ai-engineering/
 │
 ├── clean_data.py
@@ -16,6 +17,7 @@ ai-engineering/
 ├── students_cleaned.csv
 ├── .gitignore
 └── README.md
+```
 
 ## Project Files
 
@@ -27,13 +29,17 @@ ai-engineering/
 
 Install the required dependency:
 
+```bash
 pip install pandas
+```
 
 ## How to Run
 
 Run the following command in your terminal:
 
+```bash
 python clean_data.py
+```
 
 ## Purpose
 
