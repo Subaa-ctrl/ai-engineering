@@ -10,7 +10,7 @@ A Python project focused on data cleaning and preprocessing using Pandas.
 ## Project Structure
 
 ```text
-ai-engineering/
+data-cleaning/
 │
 ├── clean_data.py
 ├── students_messy.csv
